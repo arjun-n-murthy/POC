@@ -1,0 +1,24 @@
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/Sample Console App
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/Sample Console App.dll.config
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/Sample Console App.deps.json
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/Sample Console App.runtimeconfig.json
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/Sample Console App.dll
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/Sample Console App.pdb
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/Sentry.dll
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/System.Configuration.ConfigurationManager.dll
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/System.Diagnostics.EventLog.dll
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/System.Security.Cryptography.ProtectedData.dll
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Diagnostics.EventLog.Messages.dll
+/Users/arjun-work/code/poc/Sample Console App/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample Console App.csproj.AssemblyReference.cache
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample Console App.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sentry.Attributes.cs
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample Console App.AssemblyInfoInputs.cache
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample Console App.AssemblyInfo.cs
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample Console App.csproj.CoreCompileInputs.cache
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample C.B0D48A38.Up2Date
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample Console App.dll
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/refint/Sample Console App.dll
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample Console App.pdb
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/Sample Console App.genruntimeconfig.cache
+/Users/arjun-work/code/poc/Sample Console App/obj/Debug/net10.0/ref/Sample Console App.dll

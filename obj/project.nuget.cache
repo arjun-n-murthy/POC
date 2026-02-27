@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "8RNA6YnAU/4=",
+  "success": true,
+  "projectFilePath": "/Users/arjun-work/code/poc/Sample Console App/Sample Console App.csproj",
+  "expectedPackageFiles": [
+    "/Users/arjun-work/.nuget/packages/sentry/5.16.3/sentry.5.16.3.nupkg.sha512",
+    "/Users/arjun-work/.nuget/packages/system.configuration.configurationmanager/9.0.13/system.configuration.configurationmanager.9.0.13.nupkg.sha512",
+    "/Users/arjun-work/.nuget/packages/system.diagnostics.eventlog/9.0.13/system.diagnostics.eventlog.9.0.13.nupkg.sha512",
+    "/Users/arjun-work/.nuget/packages/system.security.cryptography.protecteddata/9.0.13/system.security.cryptography.protecteddata.9.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
