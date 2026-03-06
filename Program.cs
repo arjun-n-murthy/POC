@@ -21,7 +21,7 @@ class App
             o.Debug = false;
         });
 
-          SentrySdk.CaptureMessage("Bedrock - test message 1");
+          SentrySdk.CaptureMessage("Bedrock - test message 1111");
 
         try
         {
